@@ -1,0 +1,157 @@
+{
+  "wechat_auto_publish": {
+    "version": "1.0.0",
+    "description": "微信公众号自动发布配置模板",
+    
+    "wechat": {
+      "appid": "你的微信公众号AppID",
+      "secret": "你的微信公众号AppSecret",
+      "api_base_url": "https://api.weixin.qq.com/cgi-bin",
+      "token_cache_ttl": 7200,
+      "max_retries": 3,
+      "retry_delay": 1
+    },
+    
+    "paths": {
+      "articles_dir": "articles",
+      "images_dir": "images",
+      "logs_dir": "logs",
+      "temp_dir": "temp"
+    },
+    
+    "article": {
+      "default_author": "示例作者",
+      "default_show_cover": 1,
+      "default_need_comment": 0,
+      "default_only_fans_comment": 0,
+      "max_title_length": 64,
+      "max_summary_length": 120,
+      "max_content_length": 20000
+    },
+    
+    "image": {
+      "supported_formats": ["jpg", "jpeg", "png", "gif"],
+      "max_size_mb": 2,
+      "recommended_width": 900,
+      "recommended_height": 500,
+      "cover_match_rules": [
+        "{basename}_cover.{ext}",
+        "{basename}.{ext}",
+        "default_cover.{ext}"
+      ]
+    },
+    
+    "publishing": {
+      "batch_size": 3,
+      "max_concurrent": 1,
+      "rate_limit_per_second": 5,
+      "default_dry_run": false,
+      "auto_retry_failed": true,
+      "max_auto_retries": 2
+    },
+    
+    "logging": {
+      "level": "INFO",
+      "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+      "date_format": "%Y-%m-%d %H:%M:%S",
+      "max_log_files": 30,
+      "max_log_size_mb": 10,
+      "enable_console": true,
+      "enable_file": true
+    },
+    
+    "notifications": {
+      "enable": false,
+      "providers": {
+        "feishu": {
+          "webhook_url": "",
+          "mention_users": []
+        },
+        "email": {
+          "smtp_server": "",
+          "smtp_port": 587,
+          "username": "",
+          "password": "",
+          "from_address": "",
+          "to_addresses": []
+        }
+      },
+      "events": {
+        "publish_success": true,
+        "publish_failed": true,
+        "batch_complete": true,
+        "system_error": true
+      }
+    },
+    
+    "security": {
+      "encrypt_secrets": false,
+      "mask_sensitive_data": true,
+      "log_sanitization": true,
+      "ip_whitelist": [],
+      "rate_limiting": {
+        "enabled": true,
+        "requests_per_minute": 60,
+        "block_duration_minutes": 5
+      }
+    },
+    
+    "monitoring": {
+      "enable_metrics": true,
+      "metrics_port": 9090,
+      "health_check_endpoint": "/health",
+      "prometheus_enabled": false,
+      "alert_rules": {
+        "error_rate_threshold": 0.05,
+        "response_time_threshold_ms": 5000,
+        "consecutive_failures": 3
+      }
+    },
+    
+    "advanced": {
+      "proxy": {
+        "http": "",
+        "https": "",
+        "no_proxy": "localhost,127.0.0.1"
+      },
+      "cache": {
+        "enabled": true,
+        "ttl_access_token": 7100,
+        "ttl_material_list": 300,
+        "ttl_cover_match": 3600
+      },
+      "performance": {
+        "connection_pool_size": 10,
+        "timeout_seconds": 30,
+        "keepalive": true
+      },
+      "compatibility": {
+        "openclaw_min_version": "1.0.0",
+        "python_min_version": "3.7",
+        "tested_platforms": ["windows", "linux", "macos"]
+      }
+    },
+    
+    "customization": {
+      "branding": {
+        "name": "WeChat Auto Publish",
+        "version": "1.0.0",
+        "author": "WeChat Auto Publish Team",
+        "website": "https://github.com/yourusername/wechat-auto-publish",
+        "support_email": "support@example.com"
+      },
+      "ui": {
+        "language": "zh_CN",
+        "timezone": "Asia/Shanghai",
+        "date_format": "YYYY-MM-DD",
+        "time_format": "HH:mm:ss"
+      },
+      "features": {
+        "enable_ai_assistant": false,
+        "enable_scheduled_publishing": false,
+        "enable_multiple_accounts": false,
+        "enable_analytics": false
+      }
+    }
+  }
+}

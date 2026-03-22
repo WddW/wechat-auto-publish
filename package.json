@@ -1,0 +1,45 @@
+{
+  "name": "wechat-auto-publish",
+  "version": "1.0.0",
+  "description": "微信公众号自动发布技能 - 让AI帮你自动发布文章到微信公众号",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install": "node scripts/install.js",
+    "postinstall": "echo '技能安装完成！请配置微信公众号信息。'"
+  },
+  "keywords": [
+    "openclaw",
+    "wechat",
+    "公众号",
+    "publish",
+    "automation",
+    "skill"
+  ],
+  "author": "WeChat Auto Publish Team",
+  "license": "MIT",
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "fs-extra": "^11.2.0",
+    "yaml": "^2.3.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/wechat-auto-publish.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/wechat-auto-publish/issues"
+  },
+  "homepage": "https://github.com/yourusername/wechat-auto-publish#readme",
+  "openclaw": {
+    "skill": true,
+    "category": "productivity",
+    "tags": ["wechat", "publish", "automation", "chinese"],
+    "compatibility": {
+      "openclaw": ">=1.0.0"
+    }
+  }
+}

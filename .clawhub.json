@@ -1,0 +1,111 @@
+{
+  "name": "wechat-auto-publish",
+  "version": "1.0.0",
+  "description": "微信公众号自动发布技能 - 让AI帮你自动发布文章到微信公众号",
+  "author": "WeChat Auto Publish Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/wechat-auto-publish.git"
+  },
+  "homepage": "https://github.com/yourusername/wechat-auto-publish#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/wechat-auto-publish/issues"
+  },
+  "keywords": [
+    "openclaw",
+    "wechat",
+    "公众号",
+    "publish",
+    "automation",
+    "chinese",
+    "markdown",
+    "content"
+  ],
+  "categories": ["productivity", "social-media", "automation"],
+  "tags": ["wechat", "公众号", "发布", "自动化", "markdown", "内容管理"],
+  "compatibility": {
+    "openclaw": ">=1.0.0",
+    "node": ">=14.0.0",
+    "python": ">=3.7"
+  },
+  "requirements": {
+    "python": ["requests", "python-dotenv", "PyYAML", "markdown"],
+    "system": ["微信公众号账号", "已认证的公众号（订阅号或服务号）"]
+  },
+  "features": [
+    "一键发布Markdown文章到微信公众号",
+    "自动封面图匹配",
+    "批量发布支持",
+    "完整的错误处理和日志",
+    "自然语言命令接口",
+    "环境变量配置",
+    "生产就绪的发布流程"
+  ],
+  "screenshots": [],
+  "demo": {
+    "command": "帮我发布示例文章.md到微信公众号",
+    "description": "使用自然语言命令发布文章"
+  },
+  "installation": {
+    "command": "npx clawhub install wechat-auto-publish",
+    "manual": "复制到 ~/.openclaw/skills/ 目录"
+  },
+  "usage": [
+    "配置微信公众号信息",
+    "编写Markdown文章（包含Front Matter）",
+    "使用自然语言命令发布"
+  ],
+  "configuration": {
+    "env_vars": ["WECHAT_APPID", "WECHAT_SECRET"],
+    "files": [".env", "config.py"]
+  },
+  "troubleshooting": [
+    "IP白名单错误：添加服务器IP到微信公众号后台",
+    "Access Token错误：检查AppID和AppSecret",
+    "封面图上传失败：检查图片格式和大小"
+  ],
+  "contributing": {
+    "guide": "CONTRIBUTING.md",
+    "issues": "https://github.com/yourusername/wechat-auto-publish/issues",
+    "pull_requests": "欢迎提交PR"
+  },
+  "changelog": "CHANGELOG.md",
+  "maintainers": ["WeChat Auto Publish Team"],
+  "donate": {
+    "github": "https://github.com/sponsors/yourusername"
+  },
+  "social": {
+    "twitter": "",
+    "discord": "https://discord.gg/openclaw"
+  },
+  "quality": {
+    "documentation": "complete",
+    "tests": "basic",
+    "examples": "complete",
+    "maintenance": "active"
+  },
+  "stats": {
+    "downloads": 0,
+    "stars": 0,
+    "forks": 0,
+    "issues": 0
+  },
+  "badges": [
+    {
+      "alt": "OpenClaw Skill",
+      "url": "https://clawhub.com/badge/skill",
+      "img": "https://img.shields.io/badge/OpenClaw-Skill-blue"
+    },
+    {
+      "alt": "License MIT",
+      "url": "https://opensource.org/licenses/MIT",
+      "img": "https://img.shields.io/badge/License-MIT-green"
+    },
+    {
+      "alt": "Python 3.7+",
+      "url": "https://www.python.org",
+      "img": "https://img.shields.io/badge/Python-3.7+-blue"
+    }
+  ]
+}

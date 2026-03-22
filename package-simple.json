@@ -1,0 +1,14 @@
+{
+  "name": "wechat-auto-publish",
+  "version": "1.0.0",
+  "description": "微信公众号自动发布技能",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js",
+    "package": "node package-claw.js"
+  },
+  "dependencies": {
+    "archiver": "^6.0.1"
+  },
+  "devDependencies": {}
+}
